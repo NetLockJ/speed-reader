@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Speed Reader</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="reader-container">
+            <div class="orp-wrapper">
+                <span id="left-part" class="part">Speed</span>
+                <span id="focus-char" class="part centered-letter">-</span>
+                <span id="right-part" class="part">Reader</span>
+            </div>
+        </div>
+        <div class="button-container">
+            <button style="background-image: url(./svg/play.svg);" onclick="start()"></button>
+            <button style="background-image: url(./svg/pause.svg);" onclick="stop()"></button>
+            <button style="background-image: url(./svg/restart.svg);" onclick="restart()"></button>
+            <span style="margin: 10px;"></span>
+            <div class="wpm-display">
+                <span style="background-image: url(./svg/speed.svg);"></span>
+                <span id="wpm-display">600</span>
+            </div>
+            <input id="wpm-slider" class="styled-slider" type="range" min="100" max="1000" step="25">
+            
+
+        </div>
+        <div class="paste-container">
+            <textarea id="text-paste" placeholder="Paste your text here..."></textarea>
+        </div>
+    </div>
+
+</body>
+</html>
